@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ALUSET Ãâ Dritare PVC & Alumini | Fasada dhe Roletna</title>
+  <meta name="description" content="ALUSET Ãâ zgjidhje moderne pÃÂ«r dritare, dyer, fasada, roletna dhe plise rrjeta nÃÂ« Shkup.">
+
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="responsive.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+    body { font-family: 'Roboto', sans-serif; margin:0; }
+
+    header {
+      background:#003366; color:white;
+      position:sticky; top:0; z-index:1000;
+    }
+    .nav-container {
+      max-width:1200px; margin:0 auto;
+      display:flex; justify-content:space-between; align-items:center;
+      padding:10px 18px;
+    }
+    .logo-container { display:flex; align-items:center; gap:10px; }
+    .logo-container img { height:45px; }
+    .nav-links { list-style:none; display:flex; gap:20px; }
+    .nav-links li a {
+      color:white; font-weight:600; text-decoration:none;
+      padding:6px 10px; border-radius:6px;
+    }
+    .nav-links li a:hover { background:rgba(255,255,255,0.2); }
+
+    .hamburger { display:none; font-size:28px; cursor:pointer; }
+    @media(max-width:768px){
+      .nav-links {
+        position:absolute; top:60px; left:0; width:100%;
+        background:#003366; flex-direction:column; gap:0; display:none;
+      }
+      .nav-links.active { display:flex; }
+      .nav-links li a { padding:12px; display:block; }
+      .hamburger { display:block; color:white; }
+    }
+
+    .slider-container { position:relative; max-width:1200px; margin:0 auto; overflow:hidden; }
+    .slide { display:none; }
+    .slide.active { display:block; }
+    .slide img { width:100%; height:auto; display:block; }
+    .nav-arrow {
+      position:absolute; top:50%; transform:translateY(-50%);
+      font-size:28px; background:rgba(0,0,0,0.4); color:#fff;
+      padding:6px 10px; border-radius:6px; cursor:pointer;
+    }
+    .nav-arrow.prev { left:10px; }
+    .nav-arrow.next { right:10px; }
+    .dots { position:absolute; left:50%; transform:translateX(-50%); bottom:12px; display:flex; gap:6px; }
+    .dots button { width:10px; height:10px; border-radius:50%; border:none; opacity:.5; cursor:pointer; }
+    .dots button.active { opacity:1; }
+
+    .products-grid {
+      display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:20px; padding:30px;
+    }
+    .product-card {
+      background:white; padding:15px; border-radius:8px; text-align:center;
+      box-shadow:0 2px 6px rgba(0,0,0,0.1);
+    }
+    .product-card img { max-width:160px; margin-bottom:10px; }
+
+    .calc-box {
+      background:white; max-width:600px; margin:30px auto;
+      padding:20px; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.15);
+    }
+
+    .whatsapp-float { position:fixed; bottom:20px; left:20px; z-index:1200; }
+    .whatsapp-float img { width:60px; height:60px; border-radius:50%; }
+
+    .bpFab{ display:flex !important; }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="nav-container">
+      <div class="logo-container">
+        <img src="logo-aluset-blue.png" alt="ALUSET Logo" class="logo">
+        <h1>ALUSET</h1>
+      </div>
+      <div class="hamburger">?</div>
+      <ul class="nav-links">
+        <li><a href="index.html" aria-current="page">Ballina</a></li>
+        <li><a href="produktet.html">Produktet</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="rreth-nesh.html">Rreth Nesh</a></li>
+        <li><a href="kontakti.html">Kontakti</a></li>
+        <li><a href="oferta.html" class="offer-link">KÃÂ«rko OfertÃÂ«</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Slider -->
+  <section id="ballina" class="hero">
+    <div class="slider-container">
+      <div class="slide active"><img src="img/slider1.jpeg" alt="Slider 1"></div>
+      <div class="slide"><img src="img/slider2.jpeg" alt="Slider 2"></div>
+      <div class="slide"><img src="img/slider3.jpeg" alt="Slider 3"></div>
+      <div class="nav-arrow prev">&#10094;</div>
+      <div class="nav-arrow next">&#10095;</div>
+      <div class="dots"></div>
+    </div>
+  </section>
+
+  <main>
+    <section class="products">
+      <h2 style="text-align:center;">Produktet</h2>
+      <div class="products-grid">
+        <div class="product-card"><h3>PVC</h3><img src="img/pvc.png" alt="PVC"><a href="produktet.html">Shiko</a></div>
+        <div class="product-card"><h3>Alumini</h3><img src="img/alu.png" alt="Alumini"><a href="produktet.html">Shiko</a></div>
+        <div class="product-card"><h3>Fasada</h3><img src="img/fasada.png" alt="Fasada"><a href="produktet.html">Shiko</a></div>
+        <div class="product-card"><h3>Roletna</h3><img src="img/roletna.png" alt="Roletna"><a href="produktet.html">Shiko</a></div>
+        <div class="product-card"><h3>Plise</h3><img src="img/plise.png" alt="Plise"><a href="produktet.html">Shiko</a></div>
+      </div>
+    </section>
+
+    <section class="calculator" id="kalkulator">
+      <div class="calc-box">
+        <h2>?? Kalkulator pÃÂ«r Ãâ¡mime Orientuese</h2>
+        <p>Zgjidhni produktin dhe jepni dimensionet</p>
+        <form id="calc-form">
+          <label for="product">Produkt: *</label>
+          <select id="product" required>
+            <option value="">-- Zgjidhni --</option>
+            <option value="PVC">Dritare nga PVC</option>
+            <option value="Alumini">Dritare nga Alumini</option>
+            <option value="Fasada">Fasada prej alumini</option>
+            <option value="Roletna">Roletna alumini</option>
+            <option value="Plise">Plise rrjeta</option>
+          </select>
+          <label for="width">GjerÃÂ«sia (cm): *</label>
+          <input type="number" id="width" required min="1">
+          <label for="height">LartÃÂ«sia (cm): *</label>
+          <input type="number" id="height" required min="1">
+          <button type="button" id="calc-btn">Llogarit Ãâ¡mimin</button>
+          <div id="result"></div>
+          <button type="button" id="send-whatsapp">?? DÃÂ«rgo nÃÂ« WhatsApp</button>
+          <button type="button" id="send-email">?? DÃÂ«rgo nÃÂ« Email</button>
+        </form>
+      </div>
+    </section>
+
+    <div style="text-align:center; margin:40px 0;">
+      <a href="oferta.html" class="offer-btn">?? KÃÂ«rko OfertÃÂ«</a>
+    </div>
+
+    <section class="about" id="rreth-nesh">
+      <h2 style="text-align:center;">Rreth Nesh</h2>
+      <p style="max-width:800px;margin:0 auto;text-align:center;">
+        ALUSET ÃÂ«shtÃÂ« kompani familjare e themeluar nÃÂ« vitin 1993 nÃÂ« Shkup,
+        me mbi 30 vite pÃÂ«rvojÃÂ« nÃÂ« prodhimin e dritareve dhe dyerve PVC & Alumini.
+      </p>
+    </section>
+
+    <section class="contact" id="kontakti" style="text-align:center;margin:40px 0;">
+      <h2>Kontakti</h2>
+      <p>?? Ferid Bajram 8a, Butel 2 Ãâ Shkup</p>
+      <p>?? +389 75 333 024 | ?? <a href="mailto:info@aluset.mk">info@aluset.mk</a></p>
+    </section>
+  </main>
+
+  <footer style="background:#003366;color:white;text-align:center;padding:15px;">
+    <p>ÃÂ© 2025 ALUSET Ãâ Dyer & Dritare</p>
+  </footer>
+
+  <a href="#" class="whatsapp-float" id="whatsapp-btn">
+    <img src="img/whatsapp.gif" alt="WhatsApp" class="whatsapp-icon">
+  </a>
+
+  <!-- ?? WhatsApp Script -->
+  <script>
+    const phone = "38975333024";
+    document.getElementById("whatsapp-btn").addEventListener("click", (e) => {
+      e.preventDefault();
+      const isMobile = /Android|iPhone|iPad|iPod|Opera Mini|IEMobile|WPDesktop/i.test(navigator.userAgent);
+      if (isMobile) window.location.href = `whatsapp://send?phone=${phone}`;
+      else window.open(`https://wa.me/${phone}`, "_blank");
+    });
+  </script>
+
+  <!-- ?? Chatbase Widget -->
+  <script>
+    window.embeddedChatbotConfig = {
+      chatbotId: "GRwxAT58osBF5se6t-CU8",
+      domain: "www.chatbase.co"
+    };
+  </script>
+  <script src="https://www.chatbase.co/embed.min.js" id="GRwxAT58osBF5se6t-CU8" defer></script>
+
+  <!-- ?? Lidhja me serverin shumÃÂ«gjuhÃÂ«sh -->
+  <script>
+    async function sendToServer(userMessage) {
+      const lang = detectLang();
+      const res = await fetch("http://95.217.23.148:3010/chat", {
+
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ message: userMessage, lang })
+      });
+      const data = await res.json();
+      return data.reply || "Nuk mora pÃÂ«rgjigje.";
+    }
+
+    function detectLang() {
+      const lang = navigator.language || navigator.userLanguage;
+      if (lang.startsWith("mk")) return "mk";
+      if (lang.startsWith("en")) return "en";
+      return "sq";
+    }
+
+    window.addEventListener("message", async (event) => {
+      const data = event.data;
+      if (data && data.type === "userMessage") {
+        const reply = await sendToServer(data.message);
+        window.postMessage({ type: "botReply", message: reply }, "*");
+      }
+    });
+<script>
+async function sendMessageToBot(userMessage) {
+  // DÃ«rgon mesazhin te serveri pÃ«r pÃ«rkthim dhe pÃ«rgjigje
+  const response = await fetch("http://95.217.23.148:3010/chat", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ message: userMessage })
+  });
+
+  const data = await response.json();
+  if (data && data.reply) {
+    return data.reply;
+  } else {
+    return "Gabim nÃ« komunikim me serverin.";
+  }
+}
+
+// Test automatik pÃ«r kontroll
+(async () => {
+  const reply = await sendMessageToBot("Kolku chini eden prozor?");
+  console.log("?? PÃ«rgjigjja nga bot:", reply);
+})();
+</script>
+</body>
+</html>
