@@ -1,0 +1,124 @@
+/* Reset & Bazë */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f8fc;
+  color: #333;
+  line-height: 1.6;
+}
+
+a { text-decoration: none; color: inherit; }
+
+/* Header */
+header {
+  background: #003366;
+  color: white;
+  padding: 12px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header h1 { font-size: 24px; font-weight: bold; }
+.nav-links { list-style: none; display: flex; gap: 18px; }
+.nav-links li a {
+  color: white;
+  font-weight: 600;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+.nav-links li a:hover { background: rgba(255,255,255,0.2); }
+.hamburger { display: none; font-size: 28px; cursor: pointer; }
+
+/* Hero */
+.hero {
+  background: linear-gradient(#003366, #005599);
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+.hero h1 { font-size: 36px; margin-bottom: 15px; }
+.hero p { font-size: 18px; margin-bottom: 20px; }
+.hero a {
+  background: #ffcc00; color: #003366;
+  padding: 12px 20px; border-radius: 8px;
+  font-weight: bold;
+}
+.hero a:hover { background: #e6b800; }
+
+/* Products */
+.products { padding: 40px 20px; }
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+.product-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.2s;
+}
+.product-card:hover { transform: translateY(-5px); }
+.product-card h3 { color: #003366; margin-bottom: 10px; }
+.product-card img {
+  max-width: 200px;
+  width: 100%;
+  height: auto;
+  margin: 0 auto 10px;
+  display: block;
+}
+.product-card a {
+  display: inline-block;
+  background: #003366; color: white;
+  padding: 8px 14px; border-radius: 6px;
+}
+.product-card a:hover { background: #005599; }
+
+/* Kalkulator */
+.calculator { display: flex; justify-content: center; padding: 40px 20px; }
+.calc-box {
+  background: #fff;
+  border: 2px solid #003366;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.15);
+  padding: 25px;
+  max-width: 500px;
+  width: 100%;
+}
+.calc-box h2 { text-align: center; color: #003366; margin-bottom: 10px; }
+.calc-box p { text-align: center; margin-bottom: 20px; }
+.calc-box form { display: flex; flex-direction: column; gap: 12px; }
+.calc-box label { font-weight: bold; color: #003366; }
+.calc-box select, .calc-box input {
+  padding: 10px; border: 1px solid #ccc; border-radius: 6px;
+}
+.calc-box button {
+  padding: 12px; font-weight: bold;
+  border: none; border-radius: 6px; cursor: pointer;
+}
+#calc-btn { background: #003366; color: white; }
+#calc-btn:hover { background: #005599; }
+#send-whatsapp { background: #25D366; color: white; }
+#send-whatsapp:hover { background: #1ebe5d; }
+#send-email { background: #ffcc00; color: #003366; }
+#send-email:hover { background: #e6b800; }
+#result { margin-top: 10px; font-weight: bold; color: #003366; text-align: center; }
+
+/* About & Contact */
+.about, .contact { padding: 40px 20px; }
+.about { background: #eaf2f8; }
+.about h2, .contact h2 { color: #003366; margin-bottom: 10px; }
+
+/* Footer */
+footer {
+  background: #003366; color: white;
+  text-align: center; padding: 15px; margin-top: 20px;
+}

@@ -1,0 +1,145 @@
+/* ===================== */
+/* Reset & Bazë          */
+/* ===================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f8fc;
+  color: #333;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ===================== */
+/* Header & Navigimi     */
+/* ===================== */
+header {
+  background: #003366;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 2000;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 18px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+header h1 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 18px;
+  position: relative;
+}
+
+.nav-links a {
+  color: white;
+  font-weight: 600;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.nav-links a:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.hamburger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* ===== Submenu ===== */
+.nav-links .dropdown {
+  position: relative;
+}
+
+.nav-links .submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #003366;
+  list-style: none;
+  padding: 10px 0;
+  margin: 0;
+  border-radius: 5px;
+  min-width: 200px;
+  z-index: 999;
+}
+
+.nav-links .submenu li a {
+  display: block;
+  padding: 10px 15px;
+  color: white;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.nav-links .submenu li a:hover {
+  background: #0055aa;
+}
+
+/* Desktop – shfaqet me hover */
+.nav-links .dropdown:hover .submenu {
+  display: block;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    gap: 10px;
+    background: #003366;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 230px;
+    padding: 15px;
+    border-radius: 0 0 8px 8px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links .submenu {
+    position: relative;
+    background: #002244;
+    border-radius: 5px;
+  }
+
+  .nav-links .submenu.open {
+    display: block;
+  }
+
+  .nav-links a {
+    padding: 10px;
+    display: block;
+  }
+}

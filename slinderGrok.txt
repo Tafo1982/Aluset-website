@@ -1,0 +1,42 @@
+<link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+<script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+
+<div class="swiper-container">
+  <div class="swiper-wrapper">
+    <div class="swiper-slide"><img src="/images/window1.jpg" alt="ALUSET Black Frame Window"></div>
+    <div class="swiper-slide"><img src="/images/window3.jpg" alt="ALUSET White-Frame Window"></div>
+    <div class="swiper-slide"><img src="/images/facade1.jpg" alt="ALUSET Glass Facade"></div>
+    <div class="swiper-slide"><img src="/images/door1.jpg" alt="ALUSET Modern Entrance Door"></div>
+  </div>
+  <div class="swiper-button-next"></div>
+  <div class="swiper-button-prev"></div>
+  <div class="swiper-pagination"></div>
+</div>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans&display=swap');
+.swiper-container {
+  width: 100%;
+  height: 500px;
+  font-family: 'Open Sans', sans-serif;
+}
+.swiper-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.swiper-button-next, .swiper-button-prev { color: #007bff; }
+.swiper-pagination-bullet-active { background: #007bff; }
+@media (max-width: 768px) {
+  .swiper-container { height: 300px; }
+}
+</style>
+
+<script>
+const swiper = new Swiper('.swiper-container', {
+  loop: true,
+  autoplay: { delay: 3000 },
+  navigation: { nextEl: '.swiper-button-next', prevEl: '.swiper-button-prev' },
+  pagination: { el: '.swiper-pagination', clickable: true },
+});
+</script>

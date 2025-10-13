@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rreth Nesh | ALUSET - Dyer & Dritare</title>
+  <meta name="description" content="ALUSET është kompani familjare e themeluar në vitin 1993 në Shkup, me mbi 30 vite përvojë në prodhimin e dritareve dhe dyerve PVC & Alumini.">
+  <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="responsive.css">
+
+  <!-- Fontet Google: Inter + Open Sans -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+
+    /* Typografia bazë */
+    body {
+      font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 1.6;
+      letter-spacing: 0.01em;
+      color: #222;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      font-weight: 600;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+      color: #222;
+      margin-bottom: 1rem;
+    }
+    h1 { font-size: 2.5rem; margin-bottom: 1.5rem; }
+    h2 { font-size: 2rem; margin-bottom: 1.25rem; }
+    h3 { font-size: 1.5rem; margin-bottom: 1rem; }
+    p { margin-bottom: 1.25rem; }
+
+    /* WhatsApp majtas poshtë */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      z-index: 9999;
+      animation: shake 3s infinite;
+    }
+    @keyframes shake {
+      0%, 100% { transform: rotate(0deg); }
+      20% { transform: rotate(-10deg); }
+      40% { transform: rotate(10deg); }
+      60% { transform: rotate(-10deg); }
+      80% { transform: rotate(10deg); }
+    }
+    .whatsapp-float .whatsapp-icon {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      box-shadow: 0 0 12px rgba(0,0,0,0.3);
+      transition: transform 0.2s ease-in-out;
+    }
+    .whatsapp-float .whatsapp-icon:hover { transform: scale(1.1); }
+
+    /* Butoni i kuq Kërko Ofertë */
+    .offer-btn {
+      background: #e60000;
+      color: #fff;
+      font-weight: bold;
+      text-decoration: none;
+      padding: 14px 24px;
+      border-radius: 8px;
+      font-size: 18px;
+      display: inline-block;
+      transition: background 0.3s;
+      margin-top: 30px;
+    }
+    .offer-btn:hover { background: #cc0000; }
+
+    /* Chatbase Label (opsional) */
+    .chatbase-label {
+      position: fixed;
+      bottom: 75px;
+      right: 25px;
+      background: #003366;
+      color: #fff;
+      font-size: 14px;
+      font-weight: bold;
+      padding: 6px 14px;
+      border-radius: 20px;
+      white-space: nowrap;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+      z-index: 1001;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="nav-container">
+      <h1>ALUSET</h1>
+      <div class="hamburger">☰</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Ballina</a></li>
+        <li><a href="produktet.html">Produktet</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="rreth-nesh.html" aria-current="page">Rreth Nesh</a></li>
+        <li><a href="kontakti.html">Kontakti</a></li>
+        <li><a href="oferta.html" class="offer-btn">📧 Kërko Ofertë</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Intro -->
+  <main id="main-content">
+    <section id="intro">
+      <h1>Rreth Nesh</h1>
+      <div class="about-section">
+        <p>ALUSET është themeluar në vitin 1993 në Shkup si kompani familjare, me mbi 30 vite përvojë në prodhimin dhe montimin e dritareve, dyerve, fasadave dhe roletnave nga PVC dhe alumini. Ne përdorim profile gjermane ALUPLAST dhe sisteme moderne izolimi për të garantuar cilësi dhe qëndrueshmëri.</p>
+      </div>
+    </section>
+
+    <!-- Timeline -->
+    <section class="timeline">
+      <h2>Pikat Kryesore</h2>
+      <article>
+        <h3>1993 – Themelimi</h3>
+        <p>ALUSET u themelua në Shkup dhe filloi prodhimin e parë të dritareve PVC.</p>
+      </article>
+      <article>
+        <h3>2000 – Projekti i parë i madh</h3>
+        <p>Realizuam fasadën e parë të madhe prej alumini për një objekt tregtar në Shkup.</p>
+      </article>
+      <article>
+        <h3>2010 – Zgjerimi</h3>
+        <p>Zgjeruam linjën e prodhimit duke përfshirë roletna dhe sisteme moderne izolimi.</p>
+      </article>
+    </section>
+
+    <!-- Team -->
+    <section class="team-grid">
+      <h2>Ekipi Ynë</h2>
+      <article>
+        <img src="team1.jpg" alt="Drejtori Ekzekutiv">
+        <h3>Ilir Iseni</h3>
+        <p>Drejtor Ekzekutiv</p>
+      </article>
+      <article>
+        <img src="team2.jpg" alt="Menaxheri i Prodhimit">
+        <h3>Arben Aliu</h3>
+        <p>Menaxher i Prodhimit</p>
+      </article>
+      <article>
+        <img src="team3.jpg" alt="Dizajneri Teknik">
+        <h3>Elena Petrova</h3>
+        <p>Dizajnere Teknike</p>
+      </article>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 ALUSET — Dyer & Dritare</p>
+    <p>📍 Ferid Bajram 8a, Butel 2 – Shkup | 📞 +389 75 333 024 | 📧 <a href="mailto:info@aluset.mk">info@aluset.mk</a></p>
+  </footer>
+
+  <!-- WhatsApp Button -->
+  <a href="#" class="whatsapp-float" id="whatsapp-btn">
+    <img src="img/whatsapp.gif" alt="WhatsApp" class="whatsapp-icon">
+  </a>
+
+  <!-- Chatbase -->
+  <script>
+    window.embeddedChatbotConfig = {
+      chatbotId: "GRwxAT58osBF5se6t-CU8",
+      domain: "www.chatbase.co"
+    };
+  </script>
+  <script src="https://www.chatbase.co/embed.min.js"
+    chatbotId="GRwxAT58osBF5se6t-CU8"
+    domain="www.chatbase.co"
+    defer>
+  </script>
+  <div class="chatbase-label">💬 Chat me ALUSET</div>
+
+  <!-- JS -->
+  <script>
+    // WhatsApp logjikë
+    const phone = "38975333024";
+    const whatsappBtn = document.getElementById("whatsapp-btn");
+    whatsappBtn.addEventListener("click", (e) => {
+      e.preventDefault();
+      const isMobile = /Android|iPhone|iPad|iPod|Opera Mini|IEMobile|WPDesktop/i.test(navigator.userAgent);
+      if (isMobile) {
+        window.location.href = `whatsapp://send?phone=${phone}`;
+      } else {
+        window.open(`https://wa.me/${phone}`, "_blank");
+      }
+    });
+
+    // Hamburger menu logjikë
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+      hamburger.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

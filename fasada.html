@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalogu ALUSET | Fasada</title>
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css?v=3">
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css"/>
+
+  <style>
+    .swiper { width: 90%; height: 80vh; margin:auto; }
+    .swiper-slide img {
+      width:100%;
+      height:100%;
+      object-fit: contain;
+      border-radius: 6px;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    #lightbox {
+      display: none;
+      position: fixed;
+      z-index: 9999;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.9);
+      justify-content: center;
+      align-items: center;
+    }
+    #lightbox img {
+      max-width: 95%;
+      max-height: 95%;
+      border-radius: 8px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+    }
+    #lightbox:after {
+      content: "✖";
+      position: absolute;
+      top: 20px; right: 30px;
+      font-size: 28px;
+      color: #fff;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigimi -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">ALUSET</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Ballina</a></li>
+        <li><a href="produkte.html">Produktet</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="oferta.html">Oferta</a></li>
+        <li><a href="rrethnesh.html">Rreth nesh</a></li>
+        <li><a href="kontakti.html">Kontakti</a></li>
+      </ul>
+      <div class="hamburger">&#9776;</div>
+    </nav>
+  </header>
+
+  <!-- Slideri klasik -->
+  <section class="gallery">
+    <h2>📸 Galeria e Fasadave</h2>
+    <div class="swiper">
+      <div class="swiper-wrapper">
+
+        <!-- Fotot kryesore -->
+        <div class="swiper-slide"><img src="img/foto1.jpg" alt="Foto 1"></div>
+        <div class="swiper-slide"><img src="img/foto2.jpg" alt="Foto 2"></div>
+        <div class="swiper-slide"><img src="img/foto3.jpg" alt="Foto 3"></div>
+        <div class="swiper-slide"><img src="img/foto4.jpg" alt="Foto 4"></div>
+
+        <!-- Galeria -->
+        <div class="swiper-slide"><img src="img/gal1.jpeg" alt="Gal 1"></div>
+        <div class="swiper-slide"><img src="img/gal2.jpeg" alt="Gal 2"></div>
+        <div class="swiper-slide"><img src="img/gal3.jpeg" alt="Gal 3"></div>
+        <div class="swiper-slide"><img src="img/gal4.jpeg" alt="Gal 4"></div>
+        <div class="swiper-slide"><img src="img/gal5.jpeg" alt="Gal 5"></div>
+        <div class="swiper-slide"><img src="img/gal6.jpeg" alt="Gal 6"></div>
+        <div class="swiper-slide"><img src="img/gal7.jpeg" alt="Gal 7"></div>
+        <div class="swiper-slide"><img src="img/gal8.jpeg" alt="Gal 8"></div>
+        <div class="swiper-slide"><img src="img/gal9.jpeg" alt="Gal 9"></div>
+        <div class="swiper-slide"><img src="img/gal10.jpeg" alt="Gal 10"></div>
+        <div class="swiper-slide"><img src="img/gal11.jpeg" alt="Gal 11"></div>
+        <div class="swiper-slide"><img src="img/gal12.jpeg" alt="Gal 12"></div>
+        <div class="swiper-slide"><img src="img/gal13.jpeg" alt="Gal 13"></div>
+        <div class="swiper-slide"><img src="img/gal14.jpeg" alt="Gal 14"></div>
+
+        <!-- Left -->
+        <div class="swiper-slide"><img src="img/left1.jpeg" alt="Left 1"></div>
+        <div class="swiper-slide"><img src="img/left2.jpeg" alt="Left 2"></div>
+        <div class="swiper-slide"><img src="img/left3.jpeg" alt="Left 3"></div>
+
+      </div>
+
+      <!-- Butonat -->
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+      <!-- Pikat poshtë -->
+      <div class="swiper-pagination"></div>
+    </div>
+  </section>
+
+  <!-- Seksioni për fasadë -->
+  <section class="facade-section">
+    <h2>33 000 Semi-Structural Facade</h2>
+    <p>... (teksti yt ekzistues) ...</p>
+    <!-- tabela mbetet njëjtë -->
+  </section>
+
+  <!-- Katalogu FlipHTML5 -->
+  <div id="catalog-container">
+    <h2>📖 Katalogu i plotë</h2>
+    <iframe src="https://online.fliphtml5.com/ritsi/tpxh/" allowfullscreen="true"></iframe>
+  </div>
+
+  <!-- Albumi i fasadave -->
+  <div id="album-container">
+    <h2>📖 Albumi i Fasadave</h2>
+    <iframe src="https://online.fliphtml5.com/ritsi/rxol/" allowfullscreen="true"></iframe>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 ALUSET – Traditë dhe Kualitet
+  </footer>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+  <script>
+    const swiper = new Swiper('.swiper', {
+      loop: true,
+      autoplay: { delay: 4000 },
+      pagination: { el: '.swiper-pagination', clickable: true },
+      navigation: { nextEl: '.swiper-button-next', prevEl: '.swiper-button-prev' },
+    });
+
+    // Fullscreen
+    const slides = document.querySelectorAll('.swiper-slide img');
+    const lightbox = document.createElement('div');
+    lightbox.id = 'lightbox';
+    lightbox.innerHTML = '<img src="" alt="Fullscreen">';
+    document.body.appendChild(lightbox);
+
+    const lightboxImg = lightbox.querySelector('img');
+    slides.forEach(img => {
+      img.addEventListener('click', () => {
+        lightboxImg.src = img.src;
+        lightbox.style.display = 'flex';
+      });
+    });
+    lightbox.addEventListener('click', () => {
+      lightbox.style.display = 'none';
+    });
+  </script>
+
+  <!-- Script për hamburger menu -->
+  <script>
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+
+</body>
+</html>

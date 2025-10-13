@@ -1,0 +1,65 @@
+/* ===================== */
+/* Navigimi Responsive   */
+/* ===================== */
+.hamburger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  user-select: none;
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .nav-links.active {
+    display: block;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    background: #003366; /* Sfond i kaltër si header */
+    padding: 15px 0;
+    text-align: center;
+  }
+
+  .nav-links.active li {
+    margin: 12px 0;
+  }
+
+  .nav-links.active a {
+    color: #fff; /* Tekst i bardhë mbi sfond */
+    font-size: 18px;
+    font-weight: 600;
+    display: block;
+  }
+
+  .hamburger {
+    display: block;
+/* ===================== */
+/* Fix për menytë mobile */
+/* ===================== */
+@media (max-width: 768px) {
+  .nav-links.active {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    background: #003366; /* sfondi blu */
+    padding: 15px 0;
+    text-align: center;
+  }
+
+  .nav-links.active li {
+    margin: 12px 0;
+  }
+
+  .nav-links.active a {
+    color: #ffffff !important; /* Tekst i bardhë që duket mbi blu */
+    font-size: 18px;
+    font-weight: 600;
+    display: block;
+  }
+}  

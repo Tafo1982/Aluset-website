@@ -1,0 +1,30 @@
+
+/* Custom Chat Bubble Style */
+.botpress-webchat .bpw-floating-button {
+  background-color: #003366 !important; /* ALUSET blue */
+  border-radius: 50% !important;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  width: 60px !important;
+  height: 60px !important;
+}
+
+/* Optional: Floating text near the chat icon */
+#aluset-chat-label {
+  position: fixed;
+  bottom: 90px;
+  right: 90px;
+  background-color: #003366;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  z-index: 10000;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

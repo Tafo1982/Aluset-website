@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakti | ALUSET</title>
+  <link rel="stylesheet" href="style.css?v=1">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      background: #f4f8fc;
+    }
+
+    /* ===== Header & Nav ===== */
+    header {
+      background: #003366;
+      color: #fff;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 { margin: 0; }
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+    }
+    nav ul li { margin-left: 20px; }
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav ul li a:hover { text-decoration: underline; }
+
+    /* Hamburger */
+    .hamburger {
+      display: none;
+      font-size: 24px;
+      cursor: pointer;
+    }
+    @media (max-width: 768px) {
+      nav ul {
+        display: none;
+        flex-direction: column;
+        background: #003366;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 200px;
+      }
+      nav ul.show { display: flex; }
+      nav ul li { margin: 15px; }
+      .hamburger { display: block; }
+    }
+
+    /* ===== Contact Page ===== */
+    .contact-container {
+      max-width: 1000px;
+      margin: 30px auto;
+      background: #fff;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #003366;
+    }
+    .contact-info {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      margin-bottom: 30px;
+    }
+    .info-box {
+      flex: 1 1 300px;
+      padding: 15px;
+    }
+    .info-box h3 {
+      margin-bottom: 10px;
+      color: #003366;
+    }
+    form { display: flex; flex-direction: column; }
+    label { margin: 10px 0 5px; }
+    input, textarea {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      width: 100%;
+    }
+    button {
+      margin-top: 15px;
+      padding: 12px;
+      background: #003366;
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    button:hover { background: #0055aa; }
+    .map { margin-top: 30px; }
+    iframe {
+      width: 100%;
+      height: 350px;
+      border: 0;
+      border-radius: 8px;
+    }
+    footer {
+      margin-top: 40px;
+      padding: 20px;
+      background: #003366;
+      color: #fff;
+      text-align: center;
+    }
+
+    /* WhatsApp Floating Button */
+    .whatsapp-float {
+      position: fixed;
+      width: 60px;
+      height: 60px;
+      bottom: 20px;
+      left: 20px;
+      background-color: #25d366;
+      color: #fff;
+      border-radius: 50px;
+      text-align: center;
+      font-size: 30px;
+      box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+      z-index: 100;
+    }
+    .whatsapp-float i { margin-top: 15px; }
+  </style>
+  <!-- Ikona FontAwesome për WhatsApp -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Header + Nav -->
+  <header>
+    <h1>ALUSET</h1>
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+    <nav>
+      <ul id="navLinks">
+        <li><a href="index.html">Ballina</a></li>
+        <li><a href="produktet.html">Produktet</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="oferta.html">Oferta</a></li>
+        <li><a href="reth-nesh.html">Rreth Nesh</a></li>
+        <li><a href="kontakti.html">Kontakti</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="contact-container">
+    <h2>Na Kontaktoni</h2>
+
+    <!-- Info about the company -->
+    <div class="contact-info">
+      <div class="info-box">
+        <h3>Adresa</h3>
+        <p>Ul. "Ferit Bajram" br. 8-a</p>
+        <p>Skopje, Maqedoni</p>
+      </div>
+      <div class="info-box">
+        <h3>Telefon & Email</h3>
+        <p>Tel: +389 2 2634 475</p>
+        <p>Gsm: +389 75 333 024</p>
+        <p>Email: info@aluset.mk</p>
+      </div>
+      <div class="info-box">
+        <h3>Website</h3>
+        <p><a href="https://www.aluset.mk" target="_blank">www.aluset.mk</a></p>
+      </div>
+    </div>
+
+    <!-- Form -->
+    <form action="send_mail.php" method="POST">
+      <label for="name">Emri dhe Mbiemri</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="message">Mesazhi</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button type="submit">Dërgo Mesazh</button>
+    </form>
+
+    <!-- Map -->
+    <div class="map">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2964.186186423011!2d21.4300!3d41.9981!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x135415f5b6a9d8a5%3A0x123456789abcdef!2sALUSET!5e0!3m2!1ssq!2smk!4v1690000000000"
+        allowfullscreen="" loading="lazy">
+      </iframe>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 ALUSET - Të gjitha të drejtat e rezervuara</p>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/38975333024" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Chatbase (identik si faqet tjera) -->
+  <script>
+    window.embeddedChatbotConfig = {
+      chatbotId: "GRwxAT58osBF5se6t-CU8",
+      domain: "www.chatbase.co"
+    };
+  </script>
+  <script src="https://www.chatbase.co/embed.min.js" chatbotId="GRwxAT58osBF5se6t-CU8" domain="www.chatbase.co" defer></script>
+  <div class="chatbase-label" onclick="document.querySelector('.chatbase-bubble').click()">💬 Chat me ALUSET</div>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("navLinks").classList.toggle("show");
+    }
+  </script>
+</body>
+</html>

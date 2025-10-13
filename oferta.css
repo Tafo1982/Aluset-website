@@ -1,0 +1,202 @@
+/* ============================ */
+/* Slider – vetëm për oferta.html */
+/* ============================ */
+#hero {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: #000;
+}
+
+#hero .slider-container {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+#hero .slider {
+  display: flex;
+  width: 100%;
+  transition: transform 0.5s ease-in-out;
+}
+
+#hero .slide {
+  min-width: 100%;
+  height: 60vh;
+  object-fit: cover;
+  display: block;
+}
+
+#hero .nav-arrows .arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 2rem;
+  color: #fff;
+  background: rgba(0,0,0,0.5);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  padding: 10px 15px;
+  z-index: 10;
+}
+#hero .nav-arrows .prev { left: 15px; }
+#hero .nav-arrows .next { right: 15px; }
+
+#hero .nav-dots {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  z-index: 10;
+}
+#hero .nav-dots .dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.6);
+  cursor: pointer;
+}
+#hero .nav-dots .dot.active { background: #fff; }
+
+#hero .hero-text {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.6);
+}
+#hero .hero-text h1 { font-size: 36px; margin-bottom: 10px; }
+#hero .hero-text p { font-size: 18px; }
+
+/* ============================ */
+/* Kalkulator – vetëm për oferta.html */
+/* ============================ */
+#calculator {
+  max-width: 650px;
+  margin: 60px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+#calculator h2 {
+  font-size: 26px;
+  margin-bottom: 15px;
+  color: #003366;
+}
+
+#calculator .subtitle {
+  margin-bottom: 20px;
+  color: #555;
+  font-size: 15px;
+}
+
+#calculator .form-group { margin-bottom: 15px; text-align: left; }
+#calculator label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #333;
+}
+#calculator input,
+#calculator select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+#calculator .form-inline { display: flex; gap: 10px; }
+#calculator .form-inline .form-group { flex: 1; }
+
+#calculator button {
+  margin-top: 20px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#calculator .btn-primary { background: #003366; color: #fff; }
+#calculator .btn-primary:hover { background: #0055aa; }
+#calculator .btn-email { background: #444; color: #fff; }
+#calculator .btn-email:hover { background: #666; }
+#calculator .btn-whatsapp { background: #25d366; color: white; }
+#calculator .btn-whatsapp:hover { background: #1ebd5b; }
+
+#calculator .btn-group {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+#result {
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #003366;
+  display: none;
+  padding: 12px;
+  border-radius: 8px;
+  background: #f4f8fc;
+  border: 1px solid #ddd;
+}
+/* ============================ */
+/* Hamburger menu – oferta.html */
+/* ============================ */
+@media (max-width: 768px) {
+  .menu-icon {
+    display: block;
+    font-size: 28px;
+    cursor: pointer;
+    user-select: none;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    right: 10px;
+    background: #003366;
+    padding: 15px;
+    border-radius: 8px;
+    width: 220px;
+    z-index: 1000;
+  }
+
+  .nav-links li {
+    margin: 10px 0;
+  }
+
+  .nav-links a {
+    color: white;
+    padding: 8px;
+    border-radius: 4px;
+    display: block;
+  }
+
+  /* Ky është triku: kur klikohet menu-btn, hapet menuja */
+  #menu-btn:checked ~ .nav-links {
+    display: flex;
+
+/* Fsheh kutinë (checkbox) të hamburgerit */
+#menu-btn {
+  display: none !important;
+
+
+  }
+}
+

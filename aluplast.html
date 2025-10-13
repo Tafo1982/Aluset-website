@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalogu Aluplast | ALUSET</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+    }
+    header {
+      background: #003366;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+    iframe {
+      width: 100%;
+      height: 70vh;
+      border: none;
+    }
+    .oferta {
+      background: white;
+      margin: 20px auto;
+      padding: 20px;
+      max-width: 600px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      border-radius: 8px;
+    }
+    .oferta label {
+      font-weight: bold;
+      display: block;
+      margin-top: 10px;
+    }
+    .oferta input, .oferta select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+    }
+    .oferta button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      background: #003366;
+      color: white;
+      border: none;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+    .oferta button:hover {
+      background: #0055aa;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Katalogu Aluplast</h1>
+    <p>ALUSET – Traditë dhe Kualitet</p>
+  </header>
+
+  <!-- Publuu Flipbook -->
+  <iframe src="https://publuu.com/flip-book/974669/2141792" allowfullscreen></iframe>
+
+  <!-- Seksioni për ofertë -->
+  <div class="oferta">
+    <h2>Kërko ofertë</h2>
+    <label>Produkti</label>
+    <select id="produkti">
+      <option>Dritare PVC 1 Krill</option>
+      <option>Dritare PVC 2 Krilla</option>
+      <option>Roletna</option>
+      <option>Plise Rrjetë</option>
+    </select>
+
+    <label>Dimensionet (p.sh. 100x140 cm)</label>
+    <input type="text" id="dimension">
+
+    <label>Çmimi (EUR)</label>
+    <input type="text" id="cmimi">
+
+    <button onclick="generatePDF()">📄 Shkarko Ofertën PDF</button>
+  </div>
+
+  <!-- Botpress Chat -->
+  <script src="https://cdn.botpress.cloud/webchat/v3.3/inject.js"></script>
+  <script>
+    window.botpressWebChat.init({
+      composerPlaceholder: "Shkruaj mesazhin tuaj...",
+      botId: "1f9e82e3-ffb2-4475-b911-f1e17add996f",
+      clientId: "wkspace_01K5Y77KGACKP71RHD4NZ4R7QB",
+      hostUrl: "https://cdn.botpress.cloud/webchat/v3.3",
+      messagingUrl: "https://messaging.botpress.cloud",
+      botName: "ALUSET Asistent",
+      avatarUrl: "https://cdn-icons-png.flaticon.com/512/4712/4712109.png", 
+      showPoweredBy: false,
+      enableConversationDeletion: true,
+      themeColor: "#003366"
+    });
+  </script>
+
+  <!-- PDF Generator -->
+  <script>
+    function generatePDF() {
+      const { jsPDF } = window.jspdf;
+      const doc = new jsPDF();
+
+      // logo majtas sipër
+      const img = new Image();
+      img.src = "logo.png";
+      img.onload = function() {
+        doc.addImage(img, "PNG", 15, 10, 30, 20);
+
+        // header
+        doc.setFontSize(14);
+        doc.text("Oferta ALUSET – Aluplast", 60, 20);
+        doc.setFontSize(10);
+        doc.text("Adresa: Ferid Bajram 8a, Butel 2, Shkup", 150, 15, { align: "right" });
+        doc.text("Tel: +389 75 333 024 | Email: info@aluset.mk", 150, 20, { align: "right" });
+
+        // linjë ndarëse
+        doc.line(20, 35, 190, 35);
+
+        // përmbajtja
+        let produkti = document.getElementById("produkti").value;
+        let dimension = document.getElementById("dimension").value;
+        let cmimi = document.getElementById("cmimi").value;
+
+        doc.setFontSize(12);
+        doc.text("Produkti: " + produkti, 20, 50);
+        doc.text("Dimension: " + dimension, 20, 60);
+        doc.text("Çmimi: " + cmimi + " EUR", 20, 70);
+
+        // footer
+        doc.setFontSize(9);
+        doc.text("Ofertë e gjeneruar automatikisht nga www.aluset.mk", 105, 280, { align: "center" });
+
+        doc.save("Oferta-ALUSET.pdf");
+      };
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+{
+  "info": {
+    "name": "ALUSET Middleware",
+    "_postman_id": "12345678-abcd-efgh-ijkl-1234567890ab",
+    "description": "Test endpoints for ALUSET Middleware on SmarterASP.NET",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://www.aluset.mk/",
+          "protocol": "https",
+          "host": [
+            "www",
+            "aluset",
+            "mk"
+          ],
+          "path": [
+            ""
+          ]
+        }
+      }
+    },
+    {
+      "name": "Chat Endpoint",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"message\": \"Si je?\",\n  \"fromLang\": \"sq\",\n  \"toLang\": \"en\"\n}"
+        },
+        "url": {
+          "raw": "https://www.aluset.mk/chat",
+          "protocol": "https",
+          "host": [
+            "www",
+            "aluset",
+            "mk"
+          ],
+          "path": [
+            "chat"
+          ]
+        }
+      }
+    }
+  ]
+}

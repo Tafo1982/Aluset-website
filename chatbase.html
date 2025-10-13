@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chatbase | ALUSET</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      text-align: center;
+    }
+    header {
+      background: #003366;
+      color: white;
+      padding: 15px;
+    }
+    iframe {
+      width: 100%;
+      height: 85vh;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Chatbot – ALUSET</h1>
+    <p>Për çdo pyetje rreth produkteve dhe katalogut</p>
+  </header>
+
+  <!-- Opsional: Embed katalogun edhe këtu -->
+  <iframe src="https://publuu.com/flip-book/974669/2141792" allowfullscreen></iframe>
+
+  <!-- Chatbase Widget -->
+  <script>
+    window.embeddedChatbotConfig = {
+      chatbotId: "GRwxAT58osBF5se6t-CU8",  /* ID e Chatbase (ndrysho nëse ke tjetër) */
+      domain: "www.chatbase.co",
+      greeting: "Përshëndetje 👋! Jam asistenti i ALUSET. Si mund të ndihmoj?"
+    };
+  </script>
+  <script src="https://www.chatbase.co/embed.min.js"
+          chatbotId="GRwxAT58osBF5se6t-CU8"
+          domain="www.chatbase.co" defer>
+  </script>
+</body>
+</html>

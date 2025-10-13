@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kërko Ofertë | ALUSET</title>
+  <meta name="description" content="Kërkoni ofertë për dritare PVC, alumini, fasada, roletna dhe plise rrjeta nga ALUSET Shkup.">
+  <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="responsive.css">
+<link rel="stylesheet" href="oferta.css">
+<link rel="stylesheet" href="oferta.css">
+
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="nav-container">
+      <div class="logo">ALUSET</div>
+      <input type="checkbox" id="menu-btn" class="menu-btn">
+      <label for="menu-btn" class="menu-icon">☰</label>
+      <ul class="nav-links">
+        <li><a href="index.html">Ballina</a></li>
+        <li><a href="produktet.html">Produktet</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="rreth-nesh.html">Rreth Nesh</a></li>
+        <li><a href="kontakti.html">Kontakti</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Slider -->
+    <section id="hero">
+      <div class="slider-container">
+        <div class="slider">
+          <img class="slide" src="img/foto1.jpg" alt="Foto 1 ALUSET">
+          <img class="slide" src="img/foto2.jpg" alt="Foto 2 ALUSET">
+          <img class="slide" src="img/foto3.jpg" alt="Foto 3 ALUSET">
+          <img class="slide" src="img/foto4.jpg" alt="Foto 4 ALUSET">
+        </div>
+        <div class="nav-arrows">
+          <button class="arrow prev">&larr;</button>
+          <button class="arrow next">&rarr;</button>
+        </div>
+        <div class="nav-dots"></div>
+        <div class="hero-text">
+          <h1>Kërko Ofertën Tënde</h1>
+          <p>Zgjidh produktin dhe merr çmimin orientues</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kalkulator -->
+    <section id="calculator">
+      <h2>💰 Kërko Ofertën Tënde</h2>
+      <p class="subtitle">Plotësoni të dhënat dhe merrni çmimin orientues</p>
+      <form id="calc-form">
+        <div class="form-group">
+          <label for="name">👤 Emri & Mbiemri:</label>
+          <input type="text" id="name" placeholder="Shkruani emrin tuaj" required>
+        </div>
+        <div class="form-group">
+          <label for="phone">📞 Numri i telefonit:</label>
+          <input type="tel" id="phone" placeholder="+389..." required>
+        </div>
+        <div class="form-group">
+          <label for="product-type">🏷️ Produkti:</label>
+          <select id="product-type" required>
+            <option value="">-- Zgjidhni --</option>
+            <option value="PVC">Dritare nga PVC</option>
+            <option value="Alumini">Dritare nga Alumini</option>
+            <option value="Fasada">Fasada prej alumini</option>
+            <option value="Roletna">Roletna alumini</option>
+            <option value="Plise">Plise rrjeta</option>
+          </select>
+        </div>
+        <div class="form-inline">
+          <div class="form-group">
+            <label for="width">↔️ Gjerësia (cm):</label>
+            <input type="number" id="width" min="1" placeholder="100" required>
+          </div>
+          <div class="form-group">
+            <label for="height">↕️ Lartësia (cm):</label>
+            <input type="number" id="height" min="1" placeholder="120" required>
+          </div>
+          <div class="form-group">
+            <label for="quantity">🔢 Sasia:</label>
+            <input type="number" id="quantity" min="1" value="1" required>
+          </div>
+        </div>
+        <button type="button" id="calc-btn" class="btn-primary">✨ Llogarit Çmimin</button>
+        <div id="result" class="result-card"></div>
+        <div class="btn-group">
+          <button type="submit" class="btn-email">📧 Dërgo në Email</button>
+          <button type="button" id="whatsapp-calc" class="btn-whatsapp">💬 Dërgo në WhatsApp</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 ALUSET — Dyer & Dritare</p>
+    <p>📍 Ferid Bajram 8a, Butel 2 – Shkup | 📞 +389 75 333 024 | 📧 <a href="mailto:info@aluset.mk">info@aluset.mk</a></p>
+  </footer>
+
+  <!-- WhatsApp Button -->
+  <a href="#" class="whatsapp-float" id="whatsapp-btn">
+    <img src="img/whatsapp.gif" alt="WhatsApp" class="whatsapp-icon">
+  </a>
+
+  <!-- Chatbase -->
+  <script>
+    window.embeddedChatbotConfig={chatbotId:"GRwxAT58osBF5se6t-CU8",domain:"www.chatbase.co"};
+  </script>
+  <script src="https://www.chatbase.co/embed.min.js" chatbotId="GRwxAT58osBF5se6t-CU8" domain="www.chatbase.co" defer></script>
+  <div class="chatbase-label" onclick="document.querySelector('.chatbase-bubble').click()">💬 Chat me ALUSET</div>
+
+  <script>
+    /* Slider Logic */
+    const slider=document.querySelector('.slider');
+    const slides=document.querySelectorAll('.slide');
+    const prevButton=document.querySelector('.prev');
+    const nextButton=document.querySelector('.next');
+    const dotsContainer=document.querySelector('.nav-dots');
+    const sliderContainer=document.querySelector('.slider-container');
+    let currentIndex=0; let autoplayInterval;
+
+    slides.forEach((_,i)=>{const dot=document.createElement('span');dot.classList.add('dot');if(i===0)dot.classList.add('active');dot.addEventListener('click',()=>goToSlide(i));dotsContainer.appendChild(dot);});
+    const dots=document.querySelectorAll('.dot');
+
+    function updateSlider(){slider.style.transform=`translateX(-${currentIndex*100}%)`;dots.forEach((d,i)=>d.classList.toggle('active',i===currentIndex));}
+    function goToSlide(i){currentIndex=(i+slides.length)%slides.length;updateSlider();}
+    function nextSlide(){goToSlide(currentIndex+1);}
+    function prevSlide(){goToSlide(currentIndex-1);}
+    function startAutoplay(){autoplayInterval=setInterval(nextSlide,5000);}
+    function stopAutoplay(){clearInterval(autoplayInterval);}
+    nextButton.addEventListener('click',()=>{stopAutoplay();nextSlide();startAutoplay();});
+    prevButton.addEventListener('click',()=>{stopAutoplay();prevSlide();startAutoplay();});
+    sliderContainer.addEventListener('mouseenter',stopAutoplay);
+    sliderContainer.addEventListener('mouseleave',startAutoplay);
+    startAutoplay();
+
+    /* Çmimet */
+    const prices={PVC:150,Alumini:200,Fasada:250,Roletna:45,Plise:35};
+    document.getElementById('calc-btn').addEventListener('click',()=>{
+      const name=document.getElementById('name').value;
+      const phone=document.getElementById('phone').value;
+      const p=document.getElementById('product-type').value;
+      const w=parseInt(document.getElementById('width').value);
+      const h=parseInt(document.getElementById('height').value);
+      const q=parseInt(document.getElementById('quantity').value);
+      if(name&&phone&&p&&w>0&&h>0&&q>0){
+        const area=(w/100)*(h/100);
+        const total=(area*prices[p]*q).toFixed(2);
+        document.getElementById('result').innerText=`${q}x ${p} → ${total} € (${area.toFixed(2)} m² secili)`;
+        document.getElementById('result').style.display="block";
+      } else {
+        document.getElementById('result').innerText="Ju lutem plotësoni të gjitha fushat.";
+        document.getElementById('result').style.display="block";
+      }
+    });
+
+    /* Email */
+    document.getElementById('calc-form').addEventListener('submit',e=>{
+      e.preventDefault();
+      const name=document.getElementById('name').value;
+      const phone=document.getElementById('phone').value;
+      const p=document.getElementById('product-type').value;
+      const w=document.getElementById('width').value;
+      const h=document.getElementById('height').value;
+      const q=document.getElementById('quantity').value;
+      const r=document.getElementById('result').innerText;
+      if(p&&w&&h&&q&&r.includes("€")){
+        const subject=encodeURIComponent("Kërkesë për Ofertë - ALUSET");
+        const body=encodeURIComponent(`Emri: ${name}\nTel: ${phone}\nProdukt: ${p}\nDimensionet: ${w} cm x ${h} cm\nSasia: ${q}\n${r}`);
+        window.location.href=`mailto:info@aluset.mk?subject=${subject}&body=${body}`;
+      }
+    });
+
+    /* WhatsApp */
+    document.getElementById('whatsapp-calc').addEventListener('click',()=>{
+      const name=document.getElementById('name').value;
+      const phone=document.getElementById('phone').value;
+      const p=document.getElementById('product-type').value;
+      const w=document.getElementById('width').value;
+      const h=document.getElementById('height').value;
+      const q=document.getElementById('quantity').value;
+      const r=document.getElementById('result').innerText;
+      if(p&&w&&h&&q&&r.includes("€")){
+        const msg=encodeURIComponent(`Përshëndetje ALUSET 👋,\nEmri: ${name}\nTel: ${phone}\nProdukt: ${p}\nDimensionet: ${w} cm x ${h} cm\nSasia: ${q}\n${r}`);
+        window.open(`https://wa.me/38975333024?text=${msg}`,"_blank");
+      }
+    });
+
+    /* WhatsApp Floating */
+    const phoneNr="38975333024";
+    document.getElementById("whatsapp-btn").addEventListener("click",e=>{
+      e.preventDefault();
+      const isMobile=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+      if(isMobile){window.location.href=`whatsapp://send?phone=${phoneNr}`;}
+      else{window.open(`https://wa.me/${phoneNr}`,"_blank");}
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,197 @@
+/* ===== Stilimi bazë ===== */
+html, body {
+  margin: 0;
+  padding: 0;
+  max-width: 100%;
+  overflow-x: hidden;
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+/* ===== Header & Navbar ===== */
+header {
+  background: #003366;
+  padding: 10px 20px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1100px;
+  margin: auto;
+  color: white;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+.nav-links li {
+  display: inline-block;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+.nav-links a:hover {
+  background: #0055aa;
+}
+
+.hamburger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* ===== Galeria Everest ===== */
+.gallery {
+  margin: 20px auto 40px auto;
+  max-width: 1100px;
+  padding: 0 10px;
+}
+
+.gallery h2 {
+  text-align: center;
+  color: #003366;
+  margin-bottom: 15px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border: 2px solid #ccc;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  border-radius: 6px;
+  transition: transform 0.3s ease;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.05);
+}
+
+/* ===== Seksioni teknik ===== */
+.facade-section {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 15px;
+  text-align: left;
+}
+
+.facade-section h2 {
+  text-align: center;
+  color: #003366;
+  margin-bottom: 15px;
+}
+
+.facade-section p {
+  line-height: 1.6;
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+.tech-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.tech-table th, .tech-table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+.tech-table th {
+  background: #003366;
+  color: white;
+}
+
+/* ===== Katalogu & Albumi ===== */
+#catalog-container,
+#album-container {
+  width: 95%;
+  max-width: 1100px;
+  margin: 30px auto;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  background: #fff;
+  overflow: hidden;
+}
+
+#catalog-container h2,
+#album-container h2 {
+  color: #003366;
+  margin: 15px 0;
+}
+
+#catalog-container iframe,
+#album-container iframe {
+  width: 100% !important;
+  min-height: 600px;  /* desktop */
+  border: none !important;
+  display: block !important;
+}
+
+/* ===== Footer ===== */
+footer {
+  background: #003366;
+  color: white;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+/* ===== Responsiviteti ===== */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    gap: 10px;
+    background: #003366;
+    padding: 15px;
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    border-radius: 8px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .gallery-grid img {
+    height: 160px;
+  }
+
+  #catalog-container iframe,
+  #album-container iframe {
+    min-height: 400px; /* celular */
+  }
+}
