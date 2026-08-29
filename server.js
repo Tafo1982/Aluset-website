@@ -1,10 +1,18 @@
 require("dotenv").config();
 const express = require("express");
+const helmet = require("helmet");
 const fetch = require("node-fetch");
 const path = require("path");
 
 const app = express();
 const PORT = process.env.PORT || 8080;
+app.disable("x-powered-by");
+app.use(
+  helmet({
+    contentSecurityPolicy: false,
+    crossOriginEmbedderPolicy: false,
+  })
+);
 
 // Servon statikisht public/
 app.use(express.static(path.join(__dirname, "public")));

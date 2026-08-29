@@ -1,19 +1,27 @@
 
-const express = require('express');
-const path = require('path');
-const { Configuration, OpenAIApi } = require('openai');
-require('dotenv').config();
+const express = require("express");
+const helmet = require("helmet");
+const path = require("path");
+const { Configuration, OpenAIApi } = require("openai");
+require("dotenv").config();
 
 const app = express();
 const port = process.env.PORT || 3000;
+app.disable("x-powered-by");
+app.use(
+  helmet({
+    contentSecurityPolicy: false,
+    crossOriginEmbedderPolicy: false,
+  })
+);
 
 const configuration = new Configuration({
   apiKey: process.env.OPENAI_API_KEY,
 });
 const openai = new OpenAIApi(configuration);
 
-app.use(express.static(path.join(__dirname, 'public')));
-app.use(express.json());
+app.use(express.static(path.join(__dirname, "public")));
+app.use(express.json({ limit: "32kb" }));
 
 // Trajnimi i Genius
 const systemPrompt = `
